@@ -9,6 +9,8 @@ Este projeto é uma aplicação console desenvolvida em C# que simula um sistema
 * Gustavo A. RM559098
 * Gustavo M. RM556289
 
+**readme feito com llm.
+
 ## Tecnologias Utilizadas
 * **Linguagem:** C#
 * **Framework:** .NET 9.0
